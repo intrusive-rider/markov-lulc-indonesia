@@ -2,7 +2,7 @@
 
 Companion data, scripts, and figures for my paper, _"Markov Chain Modeling of Land-Use Dynamics Across Indonesia's Major Islands"_.
 
-This paper is submitted for the IF2123 Linear and Geometric Algebra course in Bandung Institute of Technology (ITB).
+This paper is submitted for the IF2123 Linear and Geometric Algebra course at Bandung Institute of Technology (ITB).
 
 # Overview
 
