@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Tooling & OS
+.ruff_cache/
+.pytest_cache/
+.DS_Store

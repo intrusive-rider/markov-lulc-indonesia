@@ -1,0 +1,22 @@
+[project]
+name = "markov-lulc-indonesia"
+version = "0.1.0"
+description = "Markov chain modelling of land-use dynamics across Indonesia's major islands using MapBiomas Indonesia Collection 4.1"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.0",
+    "matplotlib>=3.10.0",
+    "numpy>=2.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
