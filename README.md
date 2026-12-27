@@ -1,9 +1,10 @@
 # markov-lulc-indonesia
 
-Companion data, scripts, and figures for my paper, _"Markov Chain Modeling of Land-Use Dynamics Across Indonesia's Major Islands"_.
+Companion data, scripts, and figures for my paper, [_"Markov Chain Modeling of Land-Use Dynamics Across Indonesia's Major Islands"_](https://informatika.stei.itb.ac.id/~rinaldi.munir/AljabarGeometri/2026-2027/Makalah2026/Makalah-IF2123-Algeo-2026%20(55).pdf).
 
 The paper is submitted for the IF2123 Linear and Geometric Algebra course at Bandung Institute of Technology (ITB). 
-I'll add the link to the paper once it's made available.
+
+> Credit to my professor, Mr. Rinaldi Munir, for hosting the paper.
 
 # Overview
 
